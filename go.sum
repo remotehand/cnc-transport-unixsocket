@@ -1,6 +1,6 @@
 github.com/fxamacker/cbor/v2 v2.8.0 h1:fFtUGXUzXPHTIUdne5+zzMPTfffl3RD5qYnkY40vtxU=
 github.com/fxamacker/cbor/v2 v2.8.0/go.mod h1:vM4b+DJCtHn+zz7h3FFp/hDAI9WNWCsZj23V5ytsSxQ=
-github.com/remotehand/cnc v0.0.0-20260318150016-a8146f5bc272 h1:ATos7JFeWwwZb7KZvYSa9r//LdoLaftb8FMI/94ZRNw=
-github.com/remotehand/cnc v0.0.0-20260318150016-a8146f5bc272/go.mod h1:hyKZUeFuh0ex18QIVXmpr1oNJqovH7B+KnjFNrja2yI=
+github.com/remotehand/cnc v0.0.0-20260318150438-188fab00c411 h1:7Njo4pJM20xOzz8Hw7V3+pVjxio7cBCB8EskclqCWVk=
+github.com/remotehand/cnc v0.0.0-20260318150438-188fab00c411/go.mod h1:WYrusAxg1/wDc5YRaj8wCxIHZQJ3YpwC6kZgK3ZRT4E=
 github.com/x448/float16 v0.8.4 h1:qLwI1I70+NjRFUR3zs1JPUCgaCXSh3SW62uAKT1mSBM=
 github.com/x448/float16 v0.8.4/go.mod h1:14CWIYCyZA/cWjXOioeEpHeN/83MdbZDRQHoFcYsOfg=
